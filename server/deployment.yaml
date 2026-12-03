@@ -26,9 +26,9 @@ spec:
         ports:
         - containerPort: 8000
           protocol: TCP
-      restartPolicy: Always
         env:
         - name: backend_url
           value: http://nodeapp:3030
         - name: sentiment_analyzer_url
           value: http://sentianalyzer:5000/
+      restartPolicy: Always
