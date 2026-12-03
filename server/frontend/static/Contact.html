@@ -1,0 +1,54 @@
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us | Best Cars Dealership</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/bootstrap.min.css">
+</head>
+<style>
+  .contact-wrap { width: 80%; margin: auto; margin-top: 4%; display: flex; flex-direction: row; gap: 30px; }
+  .contact-img { width: 40%; border-radius: 10px; object-fit: cover; }
+  .contact-info h1 { margin-bottom: 20px; }
+  .contact-info p { font-size: 1.1rem; margin-bottom: 12px; }
+  .contact-info .label { font-weight: bold; color: darkcyan; }
+</style>
+<body>
+<div>
+  <nav class="navbar navbar-expand-lg navbar-light" style="background-color:darkturquoise; height: 1in;">
+    <div class="container-fluid">
+      <h2 style="padding-right: 5%;">Dealerships</h2>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarText">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" style="font-size: larger;" href="/">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" style="font-size: larger;" href="/about">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" style="font-size: larger;" aria-current="page" href="/contact">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="card contact-wrap" style="padding: 30px;">
+    <img class="contact-img" src="/static/contactus.png" alt="Contact Best Cars">
+    <div class="contact-info">
+      <h1>Contact Us</h1>
+      <p>Questions about a car, financing or a service visit? Our team is here to help.</p>
+      <p><span class="label">Customer support:</span> <a href="mailto:support@bestcars.com">support@bestcars.com</a></p>
+      <p><span class="label">Sales enquiries:</span> <a href="mailto:sales@bestcars.com">sales@bestcars.com</a></p>
+      <p><span class="label">Phone:</span> +1 (214) 555-0147 (toll free: 1-800-555-0199)</p>
+      <p><span class="label">Head office:</span> 2100 Commerce Street, Dallas, TX 75201, USA</p>
+      <p><span class="label">Opening hours:</span> Monday to Saturday, 9:00 AM to 7:00 PM; Sunday, 11:00 AM to 5:00 PM</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>
